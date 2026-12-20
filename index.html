@@ -1,45 +1,28 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Crown Media Downloader — a simple tool for opening and downloading publicly accessible media files from direct links.">
-  <title>Crown Media Downloader</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crown Media Downloader — download publicly accessible direct video and audio files.">
+  <title>Crown Media Downloader</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="/" aria-label="Crown Media Downloader home"><span class="crown">♛</span> CROWN <span>MEDIA</span></a>
-    <span class="tag">FREE MEDIA TOOL</span>
-  </header>
+  <header class="topbar"><a class="brand" href="/" aria-label="Crown Media Downloader home"><span class="crown">♛</span> CROWN <span>MEDIA</span></a><span class="tag">FREE MEDIA TOOL</span></header>
   <main>
     <section class="hero">
       <div class="eyebrow">SIMPLE · FAST · FREE</div>
-      <h1>Media downloads,<br><em>made simple.</em></h1>
-      <p class="intro">Open a direct link to a publicly accessible audio or video file. No account required.</p>
+      <h1>Video downloads,<br><em>made simpler.</em></h1>
+      <p class="intro">Download publicly accessible direct video and audio files when the original host permits it. No account required.</p>
       <section class="panel" aria-labelledby="tool-title">
-        <h2 id="tool-title">Direct media link</h2>
-        <label for="media-url">Paste the URL of a media file</label>
-        <div class="url-row">
-          <input id="media-url" type="url" placeholder="https://example.com/video.mp4" autocomplete="url">
-          <button id="open-btn" type="button">Open media <span>↗</span></button>
-        </div>
-        <p id="message" class="message" role="status">Supported examples: MP4, WebM, MP3, WAV and other public direct media URLs.</p>
-        <div class="notice"><strong>Important:</strong> This tool works with direct file links that the host makes publicly accessible. It does not extract videos from YouTube or bypass logins, paywalls, DRM, or platform restrictions. Only download content you have permission to use.</div>
+        <h2 id="tool-title">Download a media file</h2>
+        <label for="media-url">Paste a direct media-file URL</label>
+        <div class="url-row"><input id="media-url" type="url" placeholder="https://example.com/video.mp4" autocomplete="url"><button id="download-btn" type="button">Download file <span>↓</span></button></div>
+        <p id="message" class="message" role="status" aria-live="polite">Supported: publicly accessible MP4, WebM, MOV, MP3, WAV and similar direct files.</p>
+        <div class="notice"><strong>Important:</strong> Paste a direct file link, not a normal YouTube, Instagram, TikTok or streaming-page URL. This free Cloudflare version does not extract videos from social or streaming platforms, and cannot bypass logins, paywalls, DRM or access restrictions. Download only content you own or have permission to download.</div>
       </section>
-      <div class="features">
-        <div><span>01</span><strong>Paste a link</strong><small>Use a direct media-file URL.</small></div>
-        <div><span>02</span><strong>Open the file</strong><small>Your browser or the host handles playback/download.</small></div>
-        <div><span>03</span><strong>Stay in control</strong><small>No account or file storage on this site.</small></div>
-      </div>
+      <div class="features"><div><span>01</span><strong>Paste a direct link</strong><small>Use a public media-file URL.</small></div><div><span>02</span><strong>Download the file</strong><small>The site requests an attachment from the media host.</small></div><div><span>03</span><strong>Stay in control</strong><small>Files are streamed, not stored on this website.</small></div></div>
     </section>
-    <section class="stats" aria-label="Website statistics">
-      <div><strong id="visitor-count">—</strong><span>Total visits</span></div>
-      <div><strong>Free</strong><span>To use</span></div>
-      <div><strong>Direct</strong><span>Media links</span></div>
-    </section>
+    <section class="stats" aria-label="Website statistics"><div><strong id="visitor-count">—</strong><span>Total visits</span></div><div><strong>Free</strong><span>To use</span></div><div><strong>Direct</strong><span>Media files</span></div></section>
   </main>
   <footer><span>© <span id="year"></span> Crown Media Downloader</span><span>Use responsibly. Respect creators’ rights.</span></footer>
   <script src="app.js"></script>
-</body>
-</html>
+</body></html>
